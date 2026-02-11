@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BonusProblem/BonusProblem.csproj" />
+  <Project Path="Problem1/Problem1.csproj" />
+  <Project Path="Problem2/Problem2.csproj" />
+</Solution>
